@@ -145,7 +145,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div>
-              <h3 className="text-xl font-bold mb-4">Matheen</h3>
+              <h3 className="text-xl font-bold mb-4">matheen</h3>
               <p className="text-gray-400">
                 Full Stack Developer based in your location. Available for freelance work.
               </p>
@@ -176,7 +176,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>© 2024 Matheen. All rights reserved.</p>
+            <p>© 2024 matheen. All rights reserved.</p>
           </div>
         </div>
       </footer>

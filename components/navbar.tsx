@@ -14,7 +14,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex-shrink-0 flex items-center gap-3" aria-label="Home">
             <span className="flex items-baseline gap-2">
-              <span className="text-white font-extrabold text-2xl md:text-3xl tracking-tight border-b-2 border-primary pb-1">Matheen</span>
+              <span className="text-white font-extrabold text-2xl md:text-3xl tracking-tight border-b-2 border-primary pb-1">matheen</span>
               <span className="text-white font-extrabold text-2xl md:text-3xl tracking-tight border-b-2 border-primary pb-1">.io</span>
             </span>
           </Link>

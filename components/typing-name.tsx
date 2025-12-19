@@ -8,7 +8,7 @@ export function TypingName() {
       I am{" "}
       <span className="text-primary relative">
         <Typewriter
-          words={["Matheen"]}
+          words={["matheen"]}
           loop={1}
           typeSpeed={100}
           deleteSpeed={50}
