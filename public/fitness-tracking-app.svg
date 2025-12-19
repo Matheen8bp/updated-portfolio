@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="16" fill="#071225" />
+  <g transform="translate(80,80)">
+    <rect width="640" height="440" rx="12" fill="#061320" />
+    <rect x="40" y="40" width="220" height="120" rx="8" fill="#0B1220" />
+    <text x="56" y="72" fill="#E6E6E6" font-size="14" font-family="Arial">Workout</text>
+    <g transform="translate(300,40)">
+      <rect width="260" height="120" rx="8" fill="#031524" />
+      <text x="16" y="36" fill="#9CA3AF" font-size="12" font-family="Arial">Today</text>
+      <text x="16" y="68" fill="#F472B6" font-size="20" font-weight="700">5 km</text>
+    </g>
+    <g transform="translate(40,200)">
+      <rect width="520" height="220" rx="8" fill="#031524" />
+      <polyline points="12,180 72,140 132,160 192,120 252,132 312,108 372,144 432,120 500,152" fill="none" stroke="#FB7185" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="120" y="540" fill="#9CA3AF" font-size="14" font-family="Arial">Fitness Tracking App</text>
+</svg>

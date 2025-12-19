@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="16" fill="#071225" />
+  <g transform="translate(80,80)">
+    <rect width="640" height="440" rx="12" fill="#0B1220" />
+    <rect x="24" y="24" width="260" height="140" rx="8" fill="#0B1220" stroke="#06B6D4" stroke-width="2" />
+    <rect x="304" y="24" width="300" height="100" rx="8" fill="#071124" />
+    <text x="40" y="56" fill="#E6E6E6" font-size="16" font-family="Arial">Product</text>
+    <rect x="40" y="72" width="96" height="64" rx="6" fill="#0B1220" opacity="0.4" />
+    <rect x="152" y="72" width="132" height="64" rx="6" fill="#0B1220" opacity="0.2" />
+    <text x="320" y="56" fill="#9CA3AF" font-size="12" font-family="Arial">Cart</text>
+    <rect x="320" y="72" width="120" height="64" rx="6" fill="#062A2E" />
+    <text x="328" y="110" fill="#34D399" font-size="18" font-weight="700">$129</text>
+    <g transform="translate(24,200)">
+      <rect width="580" height="180" rx="8" fill="#031524" />
+      <polyline points="12,140 72,80 132,100 192,60 252,72 312,48 372,84 432,40 540,92" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="100" y="540" fill="#9CA3AF" font-size="14" font-family="Arial">E-commerce Platform</text>
+</svg>

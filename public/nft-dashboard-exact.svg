@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#09021a" />
+      <stop offset="1" stop-color="#12021f" />
+    </linearGradient>
+    <radialGradient id="stars" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#2b0a3a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#09021a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#5b21b6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0ea5b7" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1400" height="900" fill="url(#bg)" />
+  <rect width="1400" height="900" fill="url(#stars)" opacity="0.16" />
+  <g opacity="0.06">
+    <circle cx="1200" cy="100" r="250" fill="#8b5cf6" />
+    <circle cx="200" cy="780" r="300" fill="#0ea5b7" />
+  </g>
+
+  <!-- left sidebar -->
+  <g transform="translate(32,40)">
+    <rect width="260" height="820" rx="20" fill="#0b0f1a" opacity="0.9" stroke="#151926" />
+    <g transform="translate(28,32)">
+      <rect width="52" height="52" rx="10" fill="url(#accent)" />
+      <text x="72" y="34" fill="#E6E6E6" font-family="Inter, Arial" font-size="20" font-weight="700">NFT Market</text>
+      <text x="72" y="54" fill="#9CA3AF" font-family="Inter, Arial" font-size="12">Dashboard</text>
+
+      <!-- menu -->
+      <g transform="translate(0,96)" fill="#ffffff">
+        <rect x="0" y="0" width="204" height="48" rx="12" fill="#6d28d9" opacity="0.14" />
+        <text x="20" y="32" fill="#EDE9FF" font-family="Inter, Arial" font-size="16">Overview</text>
+        <text x="20" y="84" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">Collections</text>
+        <text x="20" y="114" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">Analytics</text>
+        <text x="20" y="144" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">Listings</text>
+        <text x="20" y="174" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">Portfolio</text>
+      </g>
+
+      <!-- connect wallet -->
+      <g transform="translate(0,640)">
+        <rect x="0" y="0" width="204" height="48" rx="12" fill="#0b1220" stroke="#2b2540" />
+        <text x="22" y="32" fill="#e6e6ff" font-family="Inter, Arial" font-size="14">Connect Wallet</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- main area -->
+  <g transform="translate(320,40)">
+    <text x="0" y="36" fill="#E6E6E6" font-family="Inter, Arial" font-size="28" font-weight="700">NFT Market Dashboard</text>
+
+    <!-- top stat cards -->
+    <g transform="translate(0,64)">
+      <g transform="translate(0,0)">
+        <rect width="300" height="92" rx="12" fill="#0b1220" stroke="#22182a" />
+        <text x="20" y="34" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">Total Market Volume</text>
+        <text x="20" y="64" fill="#ffffff" font-family="Inter, Arial" font-size="22" font-weight="700">$1.4B</text>
+      </g>
+      <g transform="translate(336,0)">
+        <rect width="300" height="92" rx="12" fill="#0b1220" stroke="#22182a" />
+        <text x="20" y="34" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">24h Volume</text>
+        <text x="20" y="64" fill="#ffffff" font-family="Inter, Arial" font-size="22" font-weight="700">$248.5M</text>
+      </g>
+      <g transform="translate(672,0)">
+        <rect width="300" height="92" rx="12" fill="#0b1220" stroke="#22182a" />
+        <text x="20" y="34" fill="#9CA3AF" font-family="Inter, Arial" font-size="14">Total Sales</text>
+        <text x="20" y="64" fill="#ffffff" font-family="Inter, Arial" font-size="22" font-weight="700">~98.6K</text>
+      </g>
+    </g>
+
+    <!-- main chart and right column -->
+    <g transform="translate(0,176)">
+      <!-- chart card -->
+      <g>
+        <rect width="760" height="360" rx="14" fill="#0b1220" stroke="#22182a" />
+        <text x="20" y="34" fill="#E6E6E6" font-family="Inter, Arial" font-size="18">NFT Price Analytics</text>
+        <!-- chart area -->
+        <rect x="20" y="64" width="720" height="260" rx="10" fill="#070913" />
+        <polyline points="40,300 120,230 200,260 280,200 360,220 440,180 520,200 600,160 700,200" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+      </g>
+
+      <!-- right column -->
+      <g transform="translate(792,0)">
+        <rect width="296" height="136" rx="12" fill="#0b1220" stroke="#22182a" />
+        <text x="20" y="30" fill="#E6E6E6" font-family="Inter, Arial" font-size="16">Top Collections</text>
+        <g transform="translate(20,46)" fill="#9CA3AF" font-family="Inter, Arial">
+          <text x="0" y="0">Azuki <tspan fill="#34D399">4.34 ETH</tspan></text>
+          <text x="0" y="28">BAYC <tspan fill="#34D399">481.43 ETH</tspan></text>
+          <text x="0" y="56">DeGods <tspan fill="#34D399">9.09 ETH</tspan></text>
+        </g>
+      </g>
+    </g>
+
+    <!-- lower analytics and lists -->
+    <g transform="translate(0,560)">
+      <rect width="760" height="180" rx="12" fill="#0b1220" stroke="#22182a" />
+      <text x="20" y="34" fill="#E6E6E6" font-family="Inter, Arial" font-size="18">NFT Price Analytics</text>
+      <g transform="translate(20,54)" fill="#9CA3AF" font-family="Inter, Arial">
+        <text x="0" y="0">Jzuk  — 4.38 ETH  <tspan fill="#34D399">+4.79%</tspan></text>
+        <text x="0" y="28">BAYC  — 6.10S ETH  <tspan fill="#34D399">+89.63%</tspan></text>
+        <text x="0" y="56">DeGods — 2.06 ETH  <tspan fill="#34D399">+49.49%</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- rightmost column of widgets -->
+  <g transform="translate(1112,40)">
+    <rect width="256" height="240" rx="14" fill="#0b1220" stroke="#22182a" />
+    <text x="20" y="32" fill="#E6E6E6" font-family="Inter, Arial" font-size="16">Top Collections</text>
+    <rect y="264" width="256" height="320" rx="14" fill="#0b1220" stroke="#22182a" />
+    <text x="20" y="296" fill="#E6E6E6" font-family="Inter, Arial" font-size="16">Live Listings</text>
+    <g transform="translate(20,320)" fill="#9CA3AF" font-family="Inter, Arial">
+      <text x="0" y="32">Cool Ape #9520  — 3.80 ETH</text>
+      <text x="0" y="64">DeGod #4523  — 10.17 ETH</text>
+      <text x="0" y="96">Anime Ape #834 — 2.20 ETH</text>
+    </g>
+    <rect y="608" width="256" height="232" rx="14" fill="#0b1220" stroke="#22182a" />
+    <text x="20" y="652" fill="#E6E6E6" font-family="Inter, Arial" font-size="16">Activity Feed</text>
+  </g>
+
+  <!-- footer copyright small -->
+  <text x="36" y="880" fill="#6b7280" font-family="Inter, Arial" font-size="12">© 2024 Matheen. Dashboard mockup</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#f3f4f6"/>
+      <stop offset="1" stop-color="#e6eef6"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fbcfe8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer background -->
+  <rect width="400" height="400" rx="16" fill="#fff" />
+
+  <!-- circular portrait frame -->
+  <g transform="translate(0,0)">
+    <circle cx="200" cy="160" r="120" fill="url(#g1)" />
+    <circle cx="200" cy="160" r="108" fill="#ffffff" />
+
+    <!-- stylized head/shoulders illustration -->
+    <g transform="translate(120,90)">
+      <!-- hair -->
+      <ellipse cx="80" cy="40" rx="64" ry="36" fill="#3b2f2f" />
+      <!-- face -->
+      <ellipse cx="80" cy="80" rx="56" ry="72" fill="#ffd9b3" />
+      <!-- eyes -->
+      <circle cx="60" cy="78" r="6" fill="#2b2b2b" />
+      <circle cx="100" cy="78" r="6" fill="#2b2b2b" />
+      <!-- smile -->
+      <path d="M58 100 Q80 118 102 100" stroke="#6b3f2f" stroke-width="3" fill="none" stroke-linecap="round" />
+      <!-- shirt -->
+      <rect x="16" y="136" width="128" height="68" rx="10" fill="#c7def2" />
+      <rect x="40" y="140" width="80" height="56" rx="8" fill="#7aa9d6" />
+    </g>
+
+    <!-- thin outer ring -->
+    <circle cx="200" cy="160" r="132" fill="none" stroke="#e6edf7" stroke-width="6" />
+  </g>
+
+  <!-- author name text bottom -->
+  <text x="200" y="320" font-family="Inter, Arial, sans-serif" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700">Mohammed Mehraj</text>
+  <text x="200" y="342" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">CEO at TechStart</text>
+</svg>

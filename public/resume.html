@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Matheen - Professional Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', 'Helvetica', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #8B5CF6;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 36px;
+            color: #8B5CF6;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 16px;
+            color: #666;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        .contact-info span {
+            font-size: 14px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            font-size: 24px;
+            color: #8B5CF6;
+            border-bottom: 2px solid #8B5CF6;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .experience-item, .education-item, .project-item {
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 3px solid #e0e0e0;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+        .item-header h3 {
+            font-size: 18px;
+            color: #333;
+        }
+        .item-header .date {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+        }
+        .item-header .company {
+            font-size: 16px;
+            color: #8B5CF6;
+            font-weight: bold;
+        }
+        ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        ul li {
+            margin-bottom: 5px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .skill-category {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .skill-category h4 {
+            color: #8B5CF6;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        .skill-category ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        .skill-category li {
+            padding: 3px 0;
+        }
+        @media print {
+            body {
+                padding: 20px;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Mohammed Matheen</h1>
+        <p>Next-Level Web Developer | Full Stack Developer</p>
+        <div class="contact-info">
+            <span>📧 mohammedmatheen8bp@gmail.com</span>
+            <span>📱 +91 8096276260</span>
+            <span>📍 Hyderabad, India</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Professional Summary</h2>
+        <p>
+            Passionate Next-Level Web Developer specializing in building modern, accessible, and high-performance 
+            web applications. Expert in React (92%), Next.js (92%), JavaScript (93%), and Node.js (87%) with 
+            strong proficiency in React Native (92%). Dedicated to creating seamless digital experiences that 
+            solve real-world problems through innovative web solutions. Skilled in both frontend and backend 
+            development with a focus on user experience, responsive design, and code quality.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Professional Experience</h2>
+        
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <h3>Full Stack Web Developer</h3>
+                    <div class="company">Tech Solutions Inc.</div>
+                </div>
+                <span class="date">2022 - Present</span>
+            </div>
+            <ul>
+                <li>Developed and maintained responsive web applications using React (92%), Next.js (92%), and Node.js (87%)</li>
+                <li>Built mobile applications using React Native (92%) for cross-platform deployment</li>
+                <li>Created modern UI/UX designs and implemented pixel-perfect responsive layouts with CSS (85%)</li>
+                <li>Implemented RESTful APIs and integrated third-party services for enhanced functionality</li>
+                <li>Optimized application performance, resulting in 40% faster load times and improved user experience</li>
+                <li>Collaborated with cross-functional teams to deliver high-quality software solutions</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <h3>Frontend Developer</h3>
+                    <div class="company">Digital Innovations Pvt. Ltd.</div>
+                </div>
+                <span class="date">2020 - 2022</span>
+            </div>
+            <ul>
+                <li>Built interactive user interfaces using React and TypeScript</li>
+                <li>Worked with design teams to implement pixel-perfect UI components</li>
+                <li>Improved user experience through A/B testing and user feedback analysis</li>
+                <li>Reduced bundle size by 30% through code optimization and lazy loading</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <h3>Junior Web Developer</h3>
+                    <div class="company">StartupHub Technologies</div>
+                </div>
+                <span class="date">2019 - 2020</span>
+            </div>
+            <ul>
+                <li>Developed responsive websites using HTML, CSS, and JavaScript</li>
+                <li>Assisted in building REST APIs using Express.js and MongoDB</li>
+                <li>Participated in agile development processes and sprint planning</li>
+                <li>Fixed bugs and implemented new features based on client requirements</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Key Projects</h2>
+        
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <h3>NFT Marketplace Dashboard</h3>
+                    <div class="company">Full Stack Application | React, Next.js, Node.js</div>
+                </div>
+            </div>
+            <ul>
+                <li>Built a modern dashboard for NFT trading with real-time updates and analytics</li>
+                <li>Integrated blockchain wallet connections and smart contract interactions</li>
+                <li>Implemented advanced filtering, search, and comprehensive analytics features</li>
+                <li>Created responsive UI with interactive charts and data visualization</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <h3>E-Commerce Platform</h3>
+                    <div class="company">Full-Stack Application | MERN Stack</div>
+                </div>
+            </div>
+            <ul>
+                <li>Developed a full-featured e-commerce solution with cart, checkout, and payment integration</li>
+                <li>Implemented secure user authentication, product management, and order tracking systems</li>
+                <li>Optimized for performance, SEO, and mobile responsiveness</li>
+                <li>Integrated third-party payment gateways and inventory management</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <h3>Social Media App</h3>
+                    <div class="company">Real-Time Application | React, Node.js, WebSocket</div>
+                </div>
+            </div>
+            <ul>
+                <li>Created a real-time social media platform with messaging and post sharing features</li>
+                <li>Implemented live notifications, comments, likes, and user interactions</li>
+                <li>Built scalable backend architecture to handle concurrent users</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <h3>Task Management Tool</h3>
+                    <div class="company">Collaborative Application | React, Node.js</div>
+                </div>
+            </div>
+            <ul>
+                <li>Created a collaborative task management application with drag-and-drop interface</li>
+                <li>Implemented real-time updates, team collaboration features, and project organization</li>
+                <li>Integrated notification system, activity tracking, and progress monitoring</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <h3>Weather Dashboard</h3>
+                    <div class="company">Frontend Application | React, API Integration</div>
+                </div>
+            </div>
+            <ul>
+                <li>Developed a weather forecasting app with interactive maps and real-time updates</li>
+                <li>Integrated multiple weather APIs for accurate forecasting</li>
+                <li>Created intuitive UI with data visualization and location-based services</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div>
+                    <h3>Fitness Tracking App</h3>
+                    <div class="company">Mobile & Web Application | React Native, React</div>
+                </div>
+            </div>
+            <ul>
+                <li>Built a personal fitness tracker with workout plans and progress monitoring</li>
+                <li>Implemented data visualization for fitness metrics and goal tracking</li>
+                <li>Created cross-platform mobile app with React Native</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h4>Frontend Technologies</h4>
+                <ul>
+                    <li>React.js (92%)</li>
+                    <li>Next.js (92%)</li>
+                    <li>JavaScript (93%)</li>
+                    <li>CSS (85%)</li>
+                    <li>React Native (92%)</li>
+                    <li>TypeScript</li>
+                    <li>HTML5/CSS3</li>
+                    <li>Tailwind CSS</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>Backend & Database</h4>
+                <ul>
+                    <li>Node.js (87%)</li>
+                    <li>Express.js</li>
+                    <li>RESTful APIs</li>
+                    <li>GraphQL</li>
+                    <li>MongoDB</li>
+                    <li>PostgreSQL</li>
+                    <li>Firebase</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>Tools & Services</h4>
+                <ul>
+                    <li>Git/GitHub</li>
+                    <li>Docker</li>
+                    <li>AWS</li>
+                    <li>CI/CD</li>
+                    <li>Jest/Testing</li>
+                    <li>Agile/Scrum</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <div class="education-item">
+            <div class="item-header">
+                <div>
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <div class="company">University Name, Hyderabad</div>
+                </div>
+                <span class="date">2015 - 2019</span>
+            </div>
+            <ul>
+                <li>Relevant Coursework: Data Structures, Algorithms, Database Systems, Web Development</li>
+                <li>GPA: 3.8/4.0</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Certifications</h2>
+        <ul>
+            <li>AWS Certified Developer - Associate (2023)</li>
+            <li>Meta Frontend Developer Professional Certificate (2022)</li>
+            <li>MongoDB Certified Developer Associate (2021)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            <li><strong>English:</strong> Fluent</li>
+            <li><strong>Hindi:</strong> Native</li>
+            <li><strong>Telugu:</strong> Conversational</li>
+        </ul>
+    </div>
+</body>
+</html>
+
