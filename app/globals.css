@@ -17,11 +17,11 @@ body {
     --background: 0 0% 100%;
     --foreground: 0 0% 3.9%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
+    --card-foreground: 222 12% 7%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
+    --primary: 154 83% 34%;
+    --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 0 0% 9%;
     --muted: 0 0% 96.1%;
@@ -30,7 +30,7 @@ body {
     --accent-foreground: 0 0% 9%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
+    --border: 210 16% 92%;
     --input: 0 0% 89.8%;
     --ring: 0 0% 3.9%;
     --chart-1: 12 76% 61%;
@@ -95,7 +95,7 @@ body {
 
 /* Typewriter cursor animation */
 .Typewriter__cursor {
-  color: #8B5CF6 !important;
+  color: #10B981 !important;
   font-weight: bold;
   animation: blink-cursor 1s infinite;
 }
@@ -108,3 +108,139 @@ body {
     opacity: 0;
   }
 }
+
+
+/* ==========================
+   UI Enhancements (subtle, performant)
+   - Smooth transitions globally for interactive elements
+   - Hover lift + soft shadow for buttons/cards/links
+   - Icon micro-interactions
+   - CTA arrow shift
+   - Scroll reveal (fade + slide up) helpers
+   - Glassmorphism: navbar already uses backdrop-blur; extra subtle config below
+   ========================== */
+
+:root {
+  --ui-duration: 220ms;
+  --ui-ease: cubic-bezier(.2,.9,.2,1);
+  --ui-shadow: 0 10px 20px rgba(2,6,23,0.07);
+  --ui-shadow-strong: 0 18px 40px rgba(2,6,23,0.10);
+}
+
+/* Transition baseline for interactive elements only (keeps paint cheap) */
+button[class*="inline-flex"],
+button,
+a[href],
+.bg-card,
+.CardWrapper,
+.rounded-lg,
+.card,
+.btn {
+  transition-property: transform, box-shadow, background-color, color, border-color;
+  transition-duration: var(--ui-duration);
+  transition-timing-function: var(--ui-ease);
+  will-change: transform, box-shadow;
+}
+
+/* Buttons / CTA subtle lift + shadow */
+button[class*="inline-flex"]:not(:disabled):hover,
+button:not(:disabled):hover,
+.btn:not(:disabled):hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ui-shadow);
+}
+
+button[class*="inline-flex"]:not(:disabled):active,
+button:not(:disabled):active {
+  transform: translateY(-1px) scale(0.998);
+  box-shadow: 0 6px 14px rgba(2,6,23,0.06);
+}
+
+/* Links: smooth color transition */
+a[href] {
+  transition: color var(--ui-duration) var(--ui-ease), text-decoration-color var(--ui-duration) var(--ui-ease);
+}
+
+/* Cards: lift + gentle shadow on hover */
+.bg-card,
+.card,
+.CardWrapper {
+  transition: transform var(--ui-duration) var(--ui-ease), box-shadow var(--ui-duration) var(--ui-ease), border-color var(--ui-duration) var(--ui-ease);
+}
+.bg-card:hover,
+.card:hover,
+.CardWrapper:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--ui-shadow-strong);
+  border-color: color-mix(in srgb, var(--border) 70%, transparent 30%);
+}
+
+/* Icon micro-interactions: scale + translate slightly on hover of parent */
+.bg-card:hover svg,
+.CardWrapper:hover svg,
+.card:hover svg,
+button:hover svg {
+  transform: translateY(-2px) scale(1.06);
+}
+
+/* CTA arrow shift: targets inline svgs within buttons (safe generic rule) */
+button svg:last-child,
+a svg:last-child {
+  transition: transform var(--ui-duration) var(--ui-ease);
+}
+button:hover svg:last-child,
+a:hover svg:last-child {
+  transform: translateX(6px);
+}
+
+/* Glassmorphism: subtle backdrop blur for navbar & dialogs (where already present) */
+nav[class*="backdrop-blur"],
+.DialogPrimitive_Content,
+.dialog-content,
+.modal {
+  background-clip: padding-box;
+  /* keep existing color but allow a hint of glass when backdrop-filter supported */
+  backdrop-filter: blur(6px) saturate(110%);
+}
+
+/* Scroll reveal helpers (use JS to add `is-revealed`) */
+.is-revealed {
+  opacity: 1 !important;
+  transform: translateY(0px) !important;
+  transition: opacity 420ms var(--ui-ease), transform 420ms var(--ui-ease);
+}
+.reveal,
+section,
+article,
+.bg-card,
+.card,
+.CardWrapper {
+  /* default hidden state for elements we reveal -- JS adds `.is-revealed` */
+  opacity: 0;
+  transform: translateY(12px);
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-revealed,
+  .reveal,
+  section,
+  article,
+  .bg-card,
+  .card,
+  .CardWrapper {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  button[class*="inline-flex"], button { transform: none !important; }
+}
+
+/* small accessibility: focus-visible clear outline with smooth transition */
+:focus-visible {
+  outline: 3px solid rgba(59,130,246,0.12);
+  outline-offset: 2px;
+  transition: outline-color var(--ui-duration) var(--ui-ease);
+}
+
+/* End UI Enhancements */

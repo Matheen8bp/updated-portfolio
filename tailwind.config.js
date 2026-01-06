@@ -17,12 +17,12 @@ export default {
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         primary: {
-          DEFAULT: "#8B5CF6",
+          DEFAULT: "#10B981",
           foreground: "#FFFFFF",
         },
         secondary: {
-          DEFAULT: "#1F1F1F",
-          foreground: "#FFFFFF",
+          DEFAULT: "#F3F4F6",
+          foreground: "#0F172A",
         },
         destructive: {
           DEFAULT: "hsl(var(--destructive))",
@@ -37,8 +37,8 @@ export default {
           foreground: "hsl(var(--accent-foreground))",
         },
         card: {
-          DEFAULT: "#1A1A1A",
-          foreground: "#FFFFFF",
+          DEFAULT: "#FFFFFF",
+          foreground: "#0F172A",
         },
       },
     },

@@ -14,8 +14,8 @@
       <stop offset="1" stop-color="#0ea5b7" stop-opacity="0.06"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" x2="1">
-      <stop offset="0" stop-color="#7c3aed"/>
-      <stop offset="1" stop-color="#06b6d4"/>
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#10B981"/>
     </linearGradient>
   </defs>
 
@@ -23,7 +23,7 @@
   <rect width="1400" height="900" fill="url(#bg)" />
   <rect width="1400" height="900" fill="url(#stars)" opacity="0.16" />
   <g opacity="0.06">
-    <circle cx="1200" cy="100" r="250" fill="#8b5cf6" />
+    <circle cx="1200" cy="100" r="250" fill="#10B981" />
     <circle cx="200" cy="780" r="300" fill="#0ea5b7" />
   </g>
 
@@ -84,7 +84,7 @@
         <text x="20" y="34" fill="#E6E6E6" font-family="Inter, Arial" font-size="18">NFT Price Analytics</text>
         <!-- chart area -->
         <rect x="20" y="64" width="720" height="260" rx="10" fill="#070913" />
-        <polyline points="40,300 120,230 200,260 280,200 360,220 440,180 520,200 600,160 700,200" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+        <polyline points="40,300 120,230 200,260 280,200 360,220 440,180 520,200 600,160 700,200" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
       </g>
 
       <!-- right column -->
